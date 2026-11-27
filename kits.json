@@ -10,5 +10,5 @@
   { "id": "9", "name": "Wing Gundam Zero EW", "grade": "MG", "series": "Gundam Wing: Endless Waltz", "scale": "1/100", "barcode": "" },
   { "id": "10", "name": "Unicorn Gundam", "grade": "PG", "series": "Gundam Unicorn", "scale": "1/60", "barcode": "" },
   { "id": "11", "name": "RX-78-2 Gundam SD", "grade": "SD", "series": "Mobile Suit Gundam", "scale": "Non-scale", "barcode": "" },
-  { "id": "12", "name": "Char's Zaku II (MS-06S)", "grade": "HG", "series": "Mobile Suit Gundam", "scale": "1/144", "barcode": "4573102588883" },
+  { "id": "12", "name": "Char's Zaku II (MS-06S)", "grade": "HG", "series": "Mobile Suit Gundam", "scale": "1/144", "barcode": "4573102588883" }
 ]
