@@ -1,0 +1,13 @@
+[
+  { "id": "1", "name": "RX-78-2 Gundam", "grade": "HG", "series": "Mobile Suit Gundam", "scale": "1/144", "barcode": "" },
+  { "id": "2", "name": "Zaku II", "grade": "HG", "series": "Mobile Suit Gundam", "scale": "1/144", "barcode": "" },
+  { "id": "3", "name": "Gundam Aerial", "grade": "HG", "series": "The Witch from Mercury", "scale": "1/144", "barcode": "" },
+  { "id": "4", "name": "Gundam Exia", "grade": "HG", "series": "Gundam 00", "scale": "1/144", "barcode": "" },
+  { "id": "5", "name": "Strike Freedom Gundam", "grade": "RG", "series": "Gundam SEED Destiny", "scale": "1/144", "barcode": "" },
+  { "id": "6", "name": "Nu Gundam", "grade": "RG", "series": "Char's Counterattack", "scale": "1/144", "barcode": "" },
+  { "id": "7", "name": "Sazabi", "grade": "RG", "series": "Char's Counterattack", "scale": "1/144", "barcode": "" },
+  { "id": "8", "name": "Gundam Barbatos", "grade": "MG", "series": "Iron-Blooded Orphans", "scale": "1/100", "barcode": "" },
+  { "id": "9", "name": "Wing Gundam Zero EW", "grade": "MG", "series": "Gundam Wing: Endless Waltz", "scale": "1/100", "barcode": "" },
+  { "id": "10", "name": "Unicorn Gundam", "grade": "PG", "series": "Gundam Unicorn", "scale": "1/60", "barcode": "" },
+  { "id": "11", "name": "RX-78-2 Gundam SD", "grade": "SD", "series": "Mobile Suit Gundam", "scale": "Non-scale", "barcode": "" }
+]
